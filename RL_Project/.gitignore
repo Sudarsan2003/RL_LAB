@@ -5,3 +5,8 @@ __pycache__/
 KiMoRe/
 data/raw/
 data/processed/skeleton/
+
+# study guides kept locally only
+presentation/Presentation_Flow_Guide.pdf
+presentation/Project_Step_by_Step.pdf
+presentation/Glossary_and_Project_Flow.pdf
