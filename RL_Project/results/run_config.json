@@ -1,0 +1,24 @@
+{
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "episodes": {
+    "Q-learning": 4000,
+    "SARSA": 4000,
+    "DQN": 3000
+  },
+  "eval_every": 200,
+  "test_rollouts_per_profile": 4,
+  "n_profiles": {
+    "train": 271,
+    "val": 54,
+    "test": 55
+  },
+  "horizon": 20,
+  "runtime_s": 622.4,
+  "quick": false
+}

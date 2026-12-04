@@ -1,0 +1,4 @@
+method,rom,speed,smoothness,consistency,score,fatigue
+Q-learning,0.2875,0.3375,0.2975,0.235,0.5525,0.93
+SARSA,0.3775,0.315,0.4025,0.3525,0.5325,0.8875
+DQN,0.3225,0.27,0.265,0.3075,0.8125,0.845

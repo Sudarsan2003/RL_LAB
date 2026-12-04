@@ -1,0 +1,5 @@
+model,split,AUC,balanced_acc
+Logistic regression,val,0.5944444444444444,0.5833333333333333
+Majority baseline,val,0.5,0.5
+Logistic regression,test,0.5866666666666667,0.5066666666666666
+Majority baseline,test,0.5,0.5

@@ -1,0 +1,15 @@
+,Q-learning,SARSA,DQN
+M1_cf_validity,1.000 ± 0.000,1.000 ± 0.000,1.000 ± 0.000
+M1_monotone_consistency,0.989 ± 0.003,0.988 ± 0.005,0.941 ± 0.009
+M2_spearman_cf_vs_perm,0.899 ± 0.132,0.825 ± 0.190,0.897 ± 0.075
+M2_top2_overlap,1.000 ± 0.000,1.000 ± 0.000,1.000 ± 0.000
+low_margin_share,0.129 ± 0.014,0.160 ± 0.019,0.733 ± 0.087
+M3_flip_rate_low_margin,0.094 ± 0.040,0.127 ± 0.035,0.069 ± 0.022
+M3_flip_rate_high_margin,0.065 ± 0.019,0.062 ± 0.018,0.002 ± 0.005
+M3_seed_disagreement_low_margin,0.416 ± 0.070,0.488 ± 0.040,0.385 ± 0.024
+M3_seed_disagreement_high_margin,0.246 ± 0.016,0.279 ± 0.010,0.208 ± 0.041
+M3_p_value_disagreement,0.023 ± 0.047,0.001 ± 0.002,0.002 ± 0.004
+M4_driver_precision_vs_oracle,0.714 ± 0.026,0.676 ± 0.029,0.634 ± 0.077
+M4_spearman_importance_vs_oracle,0.723 ± 0.172,0.699 ± 0.100,0.577 ± 0.104
+M4_action_agreement_with_oracle,0.661 ± 0.010,0.581 ± 0.029,0.646 ± 0.086
+M5_driver_jaccard_under_noise,0.936 ± 0.010,0.934 ± 0.006,0.906 ± 0.018

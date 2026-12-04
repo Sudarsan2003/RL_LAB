@@ -1,0 +1,10 @@
+subject,issue
+E_ID1,CG/Expert/E_ID1/Es3/Label/SuppInfo_E_ID1.xlsx has group CG_E; used folder
+E_ID1,CG/Expert/E_ID1/Es4/Label/SuppInfo_E_ID1.xlsx has group CG_E; used folder
+E_ID1,CG/Expert/E_ID1/Es5/Label/SuppInfo_E_ID1.xlsx has group CG_E; used folder
+E_ID16,CG/Expert/E_ID16/Es2/Label/ClinicalAssessment_E_ID16.xlsx says ID E_ID17; used folder ID
+NE_ID2,CG/NotExpert/NE_ID2/Es1/Label/ClinicalAssessment_NE_ID2.xlsx says ID E_ID1; used folder ID
+NE_ID2,CG/NotExpert/NE_ID2/Es2/Label/ClinicalAssessment_NE_ID2.xlsx says ID E_ID1; used folder ID
+NE_ID2,CG/NotExpert/NE_ID2/Es3/Label/ClinicalAssessment_NE_ID2.xlsx says ID E_ID1; used folder ID
+NE_ID2,CG/NotExpert/NE_ID2/Es4/Label/ClinicalAssessment_NE_ID2.xlsx says ID E_ID1; used folder ID
+NE_ID2,CG/NotExpert/NE_ID2/Es5/Label/ClinicalAssessment_NE_ID2.xlsx says ID E_ID1; used folder ID

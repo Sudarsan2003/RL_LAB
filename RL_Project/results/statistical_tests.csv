@@ -1,0 +1,13 @@
+comparison,test,mean_diff,statistic,p_value,n
+"Q-learning (shielded, all seeds) vs Rule-based progression (shielded)",Wilcoxon signed-rank (paired episodes),0.7065936372596496,42517.0,1.9008773492678166e-133,1100
+"Q-learning (shielded, all seeds) vs Fixed medium (shielded)",Wilcoxon signed-rank (paired episodes),1.04179540713383,87206.0,2.4255290822909484e-14,1100
+"Q-learning (shielded, all seeds) vs Fixed low (shielded)",Wilcoxon signed-rank (paired episodes),0.5962536534571489,22346.0,1.9652967526811543e-139,1100
+"SARSA (shielded, all seeds) vs Rule-based progression (shielded)",Wilcoxon signed-rank (paired episodes),0.6260390202134756,97236.0,7.69514516181604e-84,1100
+"SARSA (shielded, all seeds) vs Fixed medium (shielded)",Wilcoxon signed-rank (paired episodes),0.9612407900876558,102853.0,4.740177735609087e-27,1100
+"SARSA (shielded, all seeds) vs Fixed low (shielded)",Wilcoxon signed-rank (paired episodes),0.5156990364109749,22802.0,9.287288676280152e-131,1100
+"DQN (shielded, all seeds) vs Rule-based progression (shielded)",Wilcoxon signed-rank (paired episodes),0.6863998226158379,84981.0,1.1587063467144049e-94,1100
+"DQN (shielded, all seeds) vs Fixed medium (shielded)",Wilcoxon signed-rank (paired episodes),1.0216015924900181,94562.0,0.0005830265113606561,1100
+"DQN (shielded, all seeds) vs Fixed low (shielded)",Wilcoxon signed-rank (paired episodes),0.5760598388133371,46831.0,3.6259973775558136e-122,1100
+Q-learning vs SARSA (shielded),Welch t-test on seed means,0.08055461704617406,2.8672886136852775,0.022205910962908908,5
+Q-learning vs DQN (shielded),Welch t-test on seed means,0.02019381464381187,0.2529634592586362,0.8117000208404374,5
+SARSA vs DQN (shielded),Welch t-test on seed means,-0.06036080240236219,-0.7450062076122299,0.4922367946336139,5

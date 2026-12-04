@@ -1,0 +1,10 @@
+comparison,metric,mean_a,mean_b,p_value,n
+Q-learning (trained with filter) vs Rule-based progression,unsafe proposals / episode,0.0,2.359090909090909,9.583720740182672e-185,1100
+Q-learning (trained with filter) vs Fixed medium,unsafe proposals / episode,0.0,1.4681818181818183,1.455595922091022e-216,1100
+Q-learning (trained with filter) vs Random,unsafe proposals / episode,0.0,3.540909090909091,9.349004076406511e-184,1100
+SARSA (trained with filter) vs Rule-based progression,unsafe proposals / episode,0.0,2.359090909090909,9.583720740182672e-185,1100
+SARSA (trained with filter) vs Fixed medium,unsafe proposals / episode,0.0,1.4681818181818183,1.455595922091022e-216,1100
+SARSA (trained with filter) vs Random,unsafe proposals / episode,0.0,3.540909090909091,9.349004076406511e-184,1100
+DQN (trained with filter) vs Rule-based progression,unsafe proposals / episode,0.0009090909090909091,2.359090909090909,9.580211285685433e-185,1100
+DQN (trained with filter) vs Fixed medium,unsafe proposals / episode,0.0009090909090909091,1.4681818181818183,1.455624931812872e-216,1100
+DQN (trained with filter) vs Random,unsafe proposals / episode,0.0009090909090909091,3.540909090909091,9.352347268189831e-184,1100

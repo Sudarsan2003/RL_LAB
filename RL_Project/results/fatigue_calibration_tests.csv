@@ -1,0 +1,4 @@
+test,statistic,p_value
+Kruskal-Wallis across 5 groups,17.576237808797032,0.0014930270974645866
+Mann-Whitney patients > healthy (one-sided),21216.0,9.430791824961029e-05
+Spearman fatigue_index vs TS_norm,-0.17686487602395132,
